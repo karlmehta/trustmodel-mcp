@@ -1,5 +1,7 @@
 # TrustModel MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-karlmehta-trustmodel-mcp-08bcfbea/badge.svg)](https://www.tensorblock.co/mcp/servers/github-karlmehta-trustmodel-mcp-08bcfbea)
+
 A [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server that lets any AI agent call [TrustModel](https://trustmodel.ai) for trust evaluation, safety/bias analysis, and end-to-end agentic trace evaluation.
 
 Works with Claude Code, Cursor, Windsurf, Claude Desktop, and any other MCP-compatible client.
